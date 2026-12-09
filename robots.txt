@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pupeiden3.github.io/xinshipingua/sitemap.xml
